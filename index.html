@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kaab Labs, asistente para WhatsApp e Instagram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fbfaf7}
+a{color:#15171a}a:hover{color:#8a5a00}
+*{box-sizing:border-box}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #e9a91c;outline-offset:3px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes dot{0%,100%{opacity:.25}50%{opacity:.9}}
+.bub{animation:pop .3s ease-out}
+.dot{animation:dot 1s infinite}
+@media (prefers-reduced-motion: reduce){.bub,.dot{animation:none}}
+h1,h2,h3{overflow-wrap:break-word}
+@media (max-width: 700px){.k-nav{display:none !important}.k-head{gap:12px !important}.k-cta{padding:0 16px !important;font-size:14px !important}.k-sec{padding-top:64px !important;padding-bottom:64px !important}.k-h1{font-size:40px !important;line-height:1.1 !important}.k-h2{font-size:32px !important;line-height:1.12 !important}.k-lead{font-size:18px !important}.k-card{padding:24px !important}.k-big{font-size:46px !important}.k-detail{padding:20px 16px 24px !important}.k-stages{display:flex !important;flex-wrap:wrap}.k-stages>div{flex:1 1 30%;border-radius:8px !important}.k-row{flex-wrap:wrap}.k-row .k-tag{margin-left:52px}.k-prow{flex-direction:column;gap:2px !important}.k-prow>span{text-align:left !important}.k-ring{width:300px !important;height:300px !important;margin-left:-150px !important}}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+
+<div style="font-family: Geist, Inter, system-ui, sans-serif; color: #15171a; background: #fbfaf7; font-size: 17px; line-height: 1.6; overflow-x: clip">
+
+<div style="background: #15171a; color: #f4f2ec; font-size: 14px; padding: 10px 24px; text-align: center">Propuesta privada, no publicar. Pendiente de aprobación de Seb. Lo que va entre corchetes falta por decidir.</div>
+
+<header style="border-bottom: 1px solid #e7e4dc; padding: 0 24px">
+<div class="k-head" style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 32px; min-height: 76px; flex-wrap: wrap">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 19px; letter-spacing: -0.02em">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2l10.4 6v12L14 26 3.6 20V8z" fill="#15171a"></path><path d="M14 9.2l4.6 2.6v5.4L14 19.8l-4.6-2.6v-5.4z" fill="#e9a91c"></path></svg>
+Kaab Labs</a>
+<nav class="k-nav" aria-label="Secciones" style="display: flex; gap: 28px; flex-wrap: wrap; margin-left: auto; font-size: 15px; color: #5c6168">
+<a href="#que-hace" style="text-decoration: none; color: #4a4f56; padding: 10px 0">Qué hace</a>
+<a href="#crm" style="text-decoration: none; color: #4a4f56; padding: 10px 0">CRM</a>
+<a href="#precio" style="text-decoration: none; color: #4a4f56; padding: 10px 0">Precio</a>
+<a href="#preguntas" style="text-decoration: none; color: #4a4f56; padding: 10px 0">Preguntas</a>
+</nav>
+<a class="k-cta" href="#demo" style="display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; padding: 0 20px; border-radius: 999px; background: #15171a; color: #fbfaf7; text-decoration: none; font-weight: 500; font-size: 15px">Agenda una demo</a>
+</div>
+</header>
+
+<section class="k-sec" id="inicio" style="padding: 88px 24px 96px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0">
+<p style="margin: 0 0 28px; display: inline-flex; gap: 10px; align-items: center; font-size: 14px; color: #5c6168; border: 1px solid #e7e4dc; border-radius: 999px; padding: 6px 14px 6px 8px; background: #ffffff"><span style="background: #fbeecb; color: #6b4600; border-radius: 999px; padding: 2px 10px; font-weight: 500">[Nombre del producto]</span>por Kaab Labs</p>
+<h1 class="k-h1" style="margin: 0 0 28px; font-size: clamp(40px, 5.4vw, 76px); line-height: 1.06; font-weight: 500; letter-spacing: -0.04em">Tu negocio contesta solo. <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em">Tú decides</span> cuándo entrar.</h1>
+<p class="k-lead" style="margin: 0 0 40px; font-size: 20px; line-height: 1.55; color: #4a4f56; max-width: 560px">Un asistente en WhatsApp e Instagram que agenda citas, da precios de tu catálogo y resuelve dudas a cualquier hora. Cuando hace falta una persona, te pasa el chat. Cada cliente queda registrado en tu CRM.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 48px">
+<a href="#demo" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #15171a; color: #fbfaf7; text-decoration: none; font-weight: 500">Agenda una demo</a>
+<a href="#precio" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1px solid #cfcbc1; color: #15171a; text-decoration: none; font-weight: 500">Ver precio</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 32px; border-top: 1px solid #e7e4dc; padding-top: 28px; max-width: 560px">
+<div><div style="font-size: 15px; font-weight: 600">WhatsApp e Instagram</div><div style="font-size: 14px; color: #5c6168">en un solo asistente</div></div>
+<div><div style="font-size: 15px; font-weight: 600">Las 24 horas</div><div style="font-size: 14px; color: #5c6168">también en fin de semana</div></div>
+<div><div style="font-size: 15px; font-weight: 600">Hecho en México</div><div style="font-size: 14px; color: #5c6168">para negocios de aquí</div></div>
+</div>
+</div>
+
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; position: relative">
+<div class="k-ring" aria-hidden="true" style="position: absolute; width: 440px; height: 440px; border-radius: 50%; background: #f6e3b4; top: 90px; left: 50%; margin-left: -220px"></div>
+<div role="tablist" aria-label="App del teléfono" style="position: relative; display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #ffffff; border: 1px solid #e7e4dc; margin-bottom: 20px">
+<button role="tab" aria-selected="{{waSel}}" onClick="{{showWa}}" style="{{tabWa}}">WhatsApp</button>
+<button role="tab" aria-selected="{{igSel}}" onClick="{{showIg}}" style="{{tabIg}}">Instagram</button>
+</div>
+<div style="position: relative; width: 340px; max-width: 100%; height: 640px; border-radius: 52px; background: #15171a; padding: 11px; box-shadow: 0 40px 80px -30px rgba(21,23,26,.45), 0 0 0 1px #2c2f34 inset">
+<div style="{{screenStyle}}">
+<div style="{{headStyle}}">
+<div style="{{avStyle}}">{{av}}</div>
+<div style="min-width: 0"><div style="font-weight: 600; font-size: 15px; line-height: 1.2">{{who}}</div><div style="font-size: 12.5px; opacity: .75">{{status}}</div></div>
+</div>
+<div aria-live="polite" style="flex: 1; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 14px 12px 8px">
+<sc-for list="{{msgs}}" as="m" hint-placeholder-count="4">
+<div class="bub" style="{{m.style}}">{{m.text}}
+<sc-if value="{{m.hasSlots}}" hint-placeholder-val="{{false}}"><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px"><sc-for list="{{m.slots}}" as="s" hint-placeholder-count="3"><span style="{{slotStyle}}">{{s.v}}</span></sc-for></div></sc-if>
+<div style="text-align: right; font-size: 11.5px; opacity: .6; margin-top: 2px">{{m.t}}</div></div>
+</sc-for>
+<sc-if value="{{typing}}" hint-placeholder-val="{{false}}">
+<div style="{{typingStyle}}"><span class="dot" style="width: 7px; height: 7px; border-radius: 50%; background: currentColor"></span><span class="dot" style="width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation-delay: .15s"></span><span class="dot" style="width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation-delay: .3s"></span></div>
+</sc-if>
+</div>
+<div style="padding: 8px 12px 16px"><div style="{{inputStyle}}">Mensaje</div></div>
+</div>
+</div>
+<p style="position: relative; margin: 18px 0 0; font-size: 13px; color: #5c6168">Conversaciones de ejemplo. El asistente contesta solo.</p>
+</div>
+</div>
+</section>
+
+<section class="k-sec" id="que-hace" style="padding: 96px 24px; background: #ffffff; border-top: 1px solid #e7e4dc; border-bottom: 1px solid #e7e4dc">
+<div style="max-width: 1200px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: end; margin-bottom: 56px">
+<h2 class="k-h2" style="flex: 1 1 480px; margin: 0; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; font-weight: 500; letter-spacing: -0.035em">Lo repetitivo lo resuelve el asistente. <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">Lo importante</span> sigue siendo tuyo.</h2>
+<p style="flex: 1 1 360px; margin: 0; color: #4a4f56">Cuatro tareas que hoy te quitan horas al día y que el asistente hace igual de bien a las 11 de la noche que a las 11 de la mañana.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 1px; background: #e7e4dc; border: 1px solid #e7e4dc; border-radius: 20px; overflow: hidden">
+<div class="k-card" style="flex: 1 1 240px; min-width: 0; background: #ffffff; padding: 32px 28px 36px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b07a05" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+<h3 style="margin: 24px 0 10px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Agenda citas</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Solo ofrece horarios libres de tu agenda y nunca empalma dos citas. Un día antes manda recordatorio.</p></div>
+<div class="k-card" style="flex: 1 1 240px; min-width: 0; background: #ffffff; padding: 32px 28px 36px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b07a05" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 12h6M9 16h4"></path></svg>
+<h3 style="margin: 24px 0 10px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Cotiza</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Da precios exactos de tu catálogo. El cálculo lo hace el sistema, no la inteligencia artificial, así que no inventa números.</p></div>
+<div class="k-card" style="flex: 1 1 240px; min-width: 0; background: #ffffff; padding: 32px 28px 36px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b07a05" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>
+<h3 style="margin: 24px 0 10px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Resuelve dudas</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Horarios, ubicación, formas de pago y servicios. Lo que le enseñes, sin que lo repitas cien veces.</p></div>
+<div class="k-card" style="flex: 1 1 240px; min-width: 0; background: #ffffff; padding: 32px 28px 36px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#b07a05" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.4-4 4.4-6 8-6s6.6 2 8 6"></path></svg>
+<h3 style="margin: 24px 0 10px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Te pasa el chat</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Si el cliente pide hablar contigo o el tema es delicado, te avisa y se calla. Contestas desde tu celular o el panel.</p></div>
+</div>
+</div>
+</section>
+
+<section class="k-sec" id="crm" style="padding: 104px 24px; background: #15171a; color: #f4f2ec">
+<div style="max-width: 1200px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: end; margin-bottom: 56px">
+<h2 class="k-h2" style="flex: 1 1 480px; margin: 0; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; font-weight: 500; letter-spacing: -0.035em">Un CRM que se llena <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #f2c24f">solo</span>.</h2>
+<p style="flex: 1 1 360px; margin: 0; color: #b4b8be">Cada persona que te escribe queda guardada con su historial, sus citas y sus cotizaciones. El asistente hace el registro; tú das el seguimiento.</p>
+</div>
+
+<div style="background: #fbfaf7; color: #15171a; border-radius: 22px; overflow: hidden; box-shadow: 0 50px 100px -40px rgba(0,0,0,.6)">
+<div style="display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; padding: 18px 24px; border-bottom: 1px solid #e7e4dc; background: #ffffff">
+<div style="display: flex; gap: 7px" aria-hidden="true"><span style="width: 11px; height: 11px; border-radius: 50%; background: #e2dfd7"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #e2dfd7"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #e2dfd7"></span></div>
+<div style="font-weight: 600; font-size: 17px">Clientes</div>
+<label style="flex: 1 1 240px; display: flex"><input id="buscar" aria-label="Buscar cliente" placeholder="Buscar por nombre o teléfono" style="width: 100%; font: inherit; font-size: 15px; min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #e7e4dc; background: #fbfaf7; color: #15171a"></label>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; font-size: 13px; font-weight: 500">
+<span style="padding: 5px 12px; border-radius: 999px; background: #15171a; color: #fbfaf7">Todos 128</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #f1eee7">Nuevos 41</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #f1eee7">Cotizaron 23</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #f1eee7">Con cita 31</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: #f1eee7">Requieren atención 2</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap">
+<ul style="flex: 1 1 340px; min-width: 0; list-style: none; margin: 0; padding: 8px; background: #ffffff; border-right: 1px solid #e7e4dc">
+<sc-for list="{{people}}" as="p" hint-placeholder-count="5">
+<li><button class="k-row" onClick="{{p.pick}}" aria-current="{{p.cur}}" style="{{p.rowStyle}}">
+<span style="width: 40px; height: 40px; flex: none; border-radius: 50%; background: #15171a; color: #f2c24f; display: grid; place-items: center; font-weight: 600; font-size: 14px">{{p.ini}}</span>
+<span style="flex: 1; min-width: 0; text-align: left"><span style="display: block; font-weight: 600; font-size: 15.5px">{{p.n}}</span><span style="display: block; font-size: 13px; color: #5c6168">{{p.ch}} · {{p.last}}</span></span>
+<span class="k-tag" style="{{p.tagStyle}}">{{p.tag}}</span>
+</button></li>
+</sc-for>
+</ul>
+<div class="k-detail" style="flex: 999 1 460px; min-width: 0; padding: 28px 32px 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; gap: 16px; align-items: center">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: #15171a; color: #f2c24f; display: grid; place-items: center; font-weight: 600; font-size: 19px">{{cur.ini}}</span>
+<div><div style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">{{cur.n}}</div><div style="font-size: 14px; color: #5c6168">{{cur.ch}} · {{cur.since}}</div></div>
+</div>
+<div class="k-stages" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px">
+<sc-for list="{{stages}}" as="s" hint-placeholder-count="5"><div style="{{s.style}}">{{s.label}}</div></sc-for>
+</div>
+<div style="border-left: 1px solid #d9d5cb; margin-left: 6px; display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{cur.tl}}" as="e" hint-placeholder-count="3">
+<div style="position: relative; padding-left: 22px"><span style="position: absolute; left: -6px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: #fbfaf7; border: 2px solid #b07a05"></span><div style="font-size: 15.5px">{{e.a}}</div><div style="font-size: 13px; color: #5c6168">{{e.b}}</div></div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; background: #15171a; color: #f4f2ec; border-radius: 14px; padding: 16px 20px">
+<div style="font-size: 15px"><span style="color: #f2c24f; font-weight: 600">Siguiente paso.</span> {{cur.nx}}</div>
+<span style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; background: #f2c24f; color: #15171a; font-weight: 600; font-size: 14px">Abrir chat</span>
+</div>
+</div>
+</div>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; color: #9ba0a6">Vista de ejemplo con datos inventados. [El CRM está en diseño]</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 48px 64px; margin-top: 80px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h3 style="margin: 0 0 28px; font-size: 24px; font-weight: 500; letter-spacing: -0.02em">Tu embudo del mes, de un vistazo</h3>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px">
+<div style="display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3em; gap: 14px; align-items: center"><span style="color: #b4b8be">Te escribieron</span><div style="height: 10px; border-radius: 99px; background: #f2c24f; width: 100%"></div><span style="text-align: right; font-weight: 600">128</span></div>
+<div style="display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3em; gap: 14px; align-items: center"><span style="color: #b4b8be">Pidieron precio</span><div style="height: 10px; border-radius: 99px; background: #f2c24f; width: 42%"></div><span style="text-align: right; font-weight: 600">54</span></div>
+<div style="display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3em; gap: 14px; align-items: center"><span style="color: #b4b8be">Agendaron</span><div style="height: 10px; border-radius: 99px; background: #f2c24f; width: 24%"></div><span style="text-align: right; font-weight: 600">31</span></div>
+<div style="display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3em; gap: 14px; align-items: center"><span style="color: #b4b8be">Asistieron</span><div style="height: 10px; border-radius: 99px; background: #f2c24f; width: 20%"></div><span style="text-align: right; font-weight: 600">26</span></div>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 40px">
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Etapas de cada cliente</div><div style="font-size: 15px; color: #b4b8be">Nuevo, cotizó, agendó, asistió, volvió. Sin preguntar a nadie.</div></div>
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Seguimiento a cotizaciones</div><div style="font-size: 15px; color: #b4b8be">Ves quién pidió precio y no agendó, para retomarlo a tiempo.</div></div>
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Notas y etiquetas</div><div style="font-size: 15px; color: #b4b8be">Apunta lo importante y filtra por servicio, canal o etiqueta.</div></div>
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Agenda conectada</div><div style="font-size: 15px; color: #b4b8be">Tus citas también en Google Calendar, Apple y Outlook.</div></div>
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Reporte diario</div><div style="font-size: 15px; color: #b4b8be">Cada noche, un resumen del día en tu WhatsApp.</div></div>
+<div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 600; margin-bottom: 4px">Exporta a Excel</div><div style="font-size: 15px; color: #b4b8be">Clientes, citas y conversaciones, cuando los necesites.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="k-sec" style="padding: 104px 24px">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 class="k-h2" style="margin: 0 0 56px; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; font-weight: 500; letter-spacing: -0.035em; max-width: 760px">Del primer mensaje a tu primer cliente atendido, <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">nosotros lo configuramos</span>.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 220px; min-width: 0; border-top: 1px solid #15171a; padding-top: 20px"><div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1; color: #b07a05">1</div><h3 style="margin: 16px 0 8px; font-size: 19px; font-weight: 600">Platicamos</h3><p style="margin: 0; font-size: 15.5px; color: #5c6168">Nos cuentas tus servicios, precios, horarios y qué casos quieres atender tú.</p></div>
+<div style="flex: 1 1 220px; min-width: 0; border-top: 1px solid #15171a; padding-top: 20px"><div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1; color: #b07a05">2</div><h3 style="margin: 16px 0 8px; font-size: 19px; font-weight: 600">Lo configuramos</h3><p style="margin: 0; font-size: 15.5px; color: #5c6168">Cargamos tu catálogo y tu agenda y armamos la conversación de tu negocio.</p></div>
+<div style="flex: 1 1 220px; min-width: 0; border-top: 1px solid #15171a; padding-top: 20px"><div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1; color: #b07a05">3</div><h3 style="margin: 16px 0 8px; font-size: 19px; font-weight: 600">Lo pruebas</h3><p style="margin: 0; font-size: 15.5px; color: #5c6168">Antes de que lo vea un cliente, lo pruebas desde tu panel hasta que te convenza.</p></div>
+<div style="flex: 1 1 220px; min-width: 0; border-top: 1px solid #15171a; padding-top: 20px"><div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1; color: #b07a05">4</div><h3 style="margin: 16px 0 8px; font-size: 19px; font-weight: 600">Sale en vivo</h3><p style="margin: 0; font-size: 15.5px; color: #5c6168">Conectamos tu WhatsApp e Instagram. Sigues usando WhatsApp Business en tu celular.</p></div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 96px">
+<div class="k-card" style="flex: 1 1 300px; min-width: 0; background: #ffffff; border: 1px solid #e7e4dc; border-radius: 20px; padding: 32px">
+<div style="font-size: 13px; color: #8a5a00; font-weight: 500; margin-bottom: 14px">Salud</div>
+<h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 600; letter-spacing: -0.01em">Consultorios médicos y dentales</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Agenda, recordatorios y dudas administrativas. El asistente no recibe información clínica: si un paciente manda síntomas o recetas, lo bloquea y te pasa el chat.</p></div>
+<div class="k-card" style="flex: 1 1 300px; min-width: 0; background: #ffffff; border: 1px solid #e7e4dc; border-radius: 20px; padding: 32px">
+<div style="font-size: 13px; color: #8a5a00; font-weight: 500; margin-bottom: 14px">Belleza</div>
+<h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 600; letter-spacing: -0.01em">Peluquerías, estéticas y spas</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Citas por servicio y por persona del equipo, precios y promociones.</p></div>
+<div class="k-card" style="flex: 1 1 300px; min-width: 0; background: #ffffff; border: 1px solid #e7e4dc; border-radius: 20px; padding: 32px">
+<div style="font-size: 13px; color: #8a5a00; font-weight: 500; margin-bottom: 14px">Comercio</div>
+<h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 600; letter-spacing: -0.01em">Tiendas y ferreterías</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5c6168">Cotizaciones de tu catálogo, existencias y horarios.</p></div>
+</div>
+</div>
+</section>
+
+<section class="k-sec" id="precio" style="padding: 104px 24px; background: #ffffff; border-top: 1px solid #e7e4dc; border-bottom: 1px solid #e7e4dc">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 class="k-h2" style="margin: 0 0 20px; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; font-weight: 500; letter-spacing: -0.035em">Un precio claro. <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">Sin sorpresas.</span></h2>
+<p style="margin: 0 0 16px; color: #4a4f56">Pagas una mensualidad que ya incluye tus conversaciones del mes. Si creces, pagas solo lo extra y lo ves en tu panel al momento.</p>
+<p style="margin: 0; color: #5c6168; font-size: 15.5px">Una conversación es una ventana de 24 horas con un cliente, sin importar cuántos mensajes se manden. Los cargos de WhatsApp de Meta ya van incluidos.</p>
+</div>
+<div class="k-card" style="flex: 1 1 440px; min-width: 0; background: #15171a; color: #f4f2ec; border-radius: 24px; padding: 40px">
+<div style="font-size: 15px; color: #b4b8be">Mensualidad</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 6px 0 28px"><span class="k-big" style="font-size: 64px; font-weight: 500; letter-spacing: -0.04em; line-height: 1">$2,490</span><span style="color: #b4b8be">MXN al mes</span></div>
+<div style="display: flex; flex-direction: column; font-size: 15.5px">
+<div class="k-prow" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2f3338"><span style="color: #b4b8be">Conversaciones incluidas</span><span style="font-weight: 500">400 al mes</span></div>
+<div class="k-prow" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2f3338"><span style="color: #b4b8be">Conversación extra</span><span style="font-weight: 500">$3 MXN</span></div>
+<div class="k-prow" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2f3338"><span style="color: #b4b8be">Uso de inteligencia artificial</span><span style="font-weight: 500; text-align: right">Según consumo, visible en tu panel</span></div>
+<div class="k-prow" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2f3338"><span style="color: #b4b8be">Alta y configuración</span><span style="font-weight: 500; color: #f2c24f">[$3,990 MXN, pago único]</span></div>
+<div class="k-prow" style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid #2f3338"><span style="color: #b4b8be">WhatsApp, Instagram y CRM</span><span style="font-weight: 500">Incluidos</span></div>
+</div>
+<p style="margin: 20px 0 0; font-size: 13px; color: #9ba0a6">Precios sin IVA.</p>
+</div>
+</div>
+</section>
+
+<section class="k-sec" id="preguntas" style="padding: 104px 24px">
+<div style="max-width: 820px; margin: 0 auto">
+<h2 class="k-h2" style="margin: 0 0 40px; font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; font-weight: 500; letter-spacing: -0.035em">Preguntas frecuentes</h2>
+<details style="border-top: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Tengo que cambiar mi número de WhatsApp?</summary><p style="margin: 12px 0 0; color: #5c6168">No. Usamos tu número y puedes seguir contestando desde la app de WhatsApp Business. Cuando tú escribes en un chat, el asistente se pausa en ese chat.</p></details>
+<details style="border-top: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Qué pasa si el asistente no sabe algo?</summary><p style="margin: 12px 0 0; color: #5c6168">Le dice al cliente que una persona le contesta y te avisa. El panel te muestra las preguntas que no supo responder para que le agregues la respuesta.</p></details>
+<details style="border-top: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Es seguro para un consultorio?</summary><p style="margin: 12px 0 0; color: #5c6168">El asistente solo maneja temas administrativos: citas, precios y dudas generales. Si un paciente manda síntomas, diagnósticos o recetas, el sistema lo bloquea antes de que llegue a la inteligencia artificial y te pasa el chat.</p></details>
+<details style="border-top: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Puedo cambiar mis precios y horarios?</summary><p style="margin: 12px 0 0; color: #5c6168">Sí, desde tu panel y cuando quieras.</p></details>
+<details style="border-top: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Cuánto tarda en estar listo?</summary><p style="margin: 12px 0 0; color: #5c6168">[Plazo por definir] desde que nos das tu información.</p></details>
+<details style="border-top: 1px solid #e7e4dc; border-bottom: 1px solid #e7e4dc; padding: 22px 0"><summary style="font-size: 19px; font-weight: 500">¿Hay plazo forzoso?</summary><p style="margin: 12px 0 0; color: #5c6168">[Por definir]</p></details>
+</div>
+</section>
+
+<section class="k-sec" id="demo" style="padding: 104px 24px; background: #f6e3b4">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 class="k-h2" style="margin: 0 0 20px; font-size: clamp(36px, 4vw, 56px); line-height: 1.1; font-weight: 500; letter-spacing: -0.04em">Míralo atender <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">a tus clientes</span>.</h2>
+<p style="margin: 0; font-size: 19px; color: #3d3a33; max-width: 480px">En una demo te mostramos el asistente contestando como lo haría en tu WhatsApp, con tus propios servicios.</p>
+</div>
+<form class="k-card" onSubmit="{{send}}" style="flex: 1 1 400px; min-width: 0; background: #fbfaf7; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Tu nombre<input id="nombre" autocomplete="name" style="font: inherit; font-size: 16px; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid #cfcbc1; background: #ffffff; color: #15171a"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">WhatsApp<input id="tel" type="tel" autocomplete="tel" style="font: inherit; font-size: 16px; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid #cfcbc1; background: #ffffff; color: #15171a"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Giro<select id="giro" style="font: inherit; font-size: 16px; min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid #cfcbc1; background: #ffffff; color: #15171a"><option>Consultorio médico o dental</option><option>Peluquería, estética o spa</option><option>Tienda o ferretería</option><option>Otro</option></select></label>
+<button type="submit" style="min-height: 52px; border: 0; border-radius: 999px; background: #15171a; color: #fbfaf7; font: inherit; font-weight: 500; cursor: pointer">Quiero mi demo</button>
+<p role="status" style="margin: 0; font-size: 14px; color: #5c6168; min-height: 1.4em">{{sent}}</p>
+</form>
+</div>
+</section>
+
+<footer style="padding: 40px 24px; background: #15171a; color: #b4b8be; font-size: 14px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between">
+<span>Kaab Labs, México</span><span>[Aviso de privacidad] · [Contacto]</span>
+</div>
+</footer>
+</div>
+</template>
+<script type="text/plain" id="dc-logic">
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { app: 'wa', n: 1, typing: false, sel: 0, sent: '' };
+    this.C = {
+      wa: { who: 'Consultorio Dra. Pérez', st: 'en línea', av: 'C', m: [
+        ['c', 'Hola, ¿tienen cita para mañana en la tarde?', '21:42'],
+        ['b', '¡Hola! Soy el asistente del consultorio. Mañana martes tengo estos horarios libres:', '21:42', ['16:00', '17:00', '18:30']],
+        ['c', 'A las 5, por favor. ¿Cuánto cuesta la consulta?', '21:43'],
+        ['b', 'Listo, quedó tu cita el martes 22 a las 17:00. La consulta general cuesta $600. Un día antes te mando recordatorio.', '21:43'],
+        ['c', '¿Puedo hablar con la doctora?', '21:44'],
+        ['b', 'Claro, ya le avisé. Te contesta en cuanto pueda.', '21:44']] },
+      ig: { who: 'estudio.luna', st: 'Estética · activo ahora', av: 'L', m: [
+        ['c', 'Hola, ¿cuánto cuesta corte y tinte?', '19:05'],
+        ['b', '¡Hola! Corte de dama $350 y tinte desde $900. Juntos quedan en $1,250. ¿Te aparto un lugar?', '19:05'],
+        ['c', 'Sí, el sábado en la mañana', '19:06'],
+        ['b', 'El sábado 26 tengo estos horarios con Mariana:', '19:06', ['10:00', '11:30']],
+        ['c', 'A las 10', '19:06'],
+        ['b', 'Listo, quedaste el sábado 26 a las 10:00. El viernes te mando recordatorio.', '19:07']] }
+    };
+    this.P = [
+      { n: 'María López', ch: 'Instagram', s: 2, last: 'hoy, 19:07', since: 'cliente desde octubre', tl: [['Agendó corte y tinte para el sábado 26, 10:00', 'Hoy · por el asistente'], ['Pidió precio de corte y tinte: $1,250', 'Hoy · Instagram'], ['Asistió a corte', '15 nov · marcado en el panel']], nx: 'Recordatorio automático el viernes 25.' },
+      { n: 'Jorge Ramírez', ch: 'WhatsApp', s: 1, last: 'ayer, 13:20', since: 'nuevo este mes', tl: [['Pidió cotización de 3 servicios: $2,180', 'Ayer · por el asistente'], ['Preguntó por formas de pago', 'Ayer · WhatsApp']], nx: 'Cotizó y no agendó. Darle seguimiento.' },
+      { n: 'Ana Torres', ch: 'WhatsApp', s: 3, last: 'ayer, 21:10', since: 'cliente desde agosto', tl: [['Pidió hablar con una persona', 'Ayer · el asistente te avisó'], ['Agendó cita', '12 dic · por el asistente']], nx: 'Lleva 14 horas esperando tu respuesta.' },
+      { n: 'Luis Herrera', ch: 'Instagram', s: 0, last: 'hoy, 09:02', since: 'nuevo hoy', tl: [['Preguntó horarios y ubicación', 'Hoy · contestó el asistente']], nx: 'Sin acción pendiente.' },
+      { n: 'Sofía Méndez', ch: 'WhatsApp', s: 2, last: 'lun, 18:45', since: 'cliente desde junio', tl: [['Agendó limpieza para el martes 22', 'Lun · por el asistente'], ['Volvió después de 3 meses', 'Lun · WhatsApp']], nx: 'Recordatorio automático el lunes.' }
+    ];
+  }
+  reduced() { return typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  componentDidMount() { this.start('wa'); }
+  componentWillUnmount() { clearTimeout(this.t); }
+  start(app) {
+    clearTimeout(this.t);
+    if (this.reduced()) { this.setState({ app: app, n: this.C[app].m.length, typing: false }); return; }
+    this.setState({ app: app, n: 1, typing: false });
+    this.t = setTimeout(() => this.step(), 500);
+  }
+  step() {
+    const app = this.state.app, list = this.C[app].m, n = this.state.n;
+    if (n >= list.length) { this.t = setTimeout(() => this.start(app === 'wa' ? 'ig' : 'wa'), 3200); return; }
+    if (list[n][0] === 'b') {
+      this.setState({ typing: true });
+      this.t = setTimeout(() => { this.setState({ typing: false, n: n + 1 }); this.t = setTimeout(() => this.step(), 1500); }, 1200);
+    } else {
+      this.t = setTimeout(() => { this.setState({ n: n + 1 }); this.t = setTimeout(() => this.step(), 400); }, 900);
+    }
+  }
+  renderVals() {
+    const app = this.state.app, c = this.C[app], ig = app === 'ig';
+    const msgs = c.m.slice(0, this.state.n).map((m) => {
+      const me = m[0] === 'c';
+      const bg = ig ? (me ? '#3797f0' : '#efefef') : (me ? '#d9fdd3' : '#ffffff');
+      const fg = ig && me ? '#ffffff' : '#111b21';
+      return {
+        text: m[1], t: m[2], hasSlots: !!m[3], slots: (m[3] || []).map((v) => ({ v: v })),
+        style: 'max-width: 84%; padding: 8px 12px; font-size: 14px; line-height: 1.4; align-self: ' + (me ? 'flex-end' : 'flex-start') + '; background: ' + bg + '; color: ' + fg + '; border-radius: ' + (ig ? '20px' : '12px') + (ig ? '' : '; box-shadow: 0 1px 0 rgba(0,0,0,.08)')
+      };
+    });
+    const tab = (on) => 'min-height: 40px; padding: 0 18px; border-radius: 999px; border: 0; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; background: ' + (on ? '#15171a' : 'transparent') + '; color: ' + (on ? '#fbfaf7' : '#4a4f56');
+    const sel = this.state.sel, cur = this.P[sel];
+    const tags = ['Nuevo', 'Cotizó', 'Agendó', 'Requiere atención'];
+    const tagCol = [['#e8eefb', '#22489a'], ['#fbeecb', '#6b4600'], ['#e1f1e5', '#1d5e30'], ['#fbe3e1', '#9a2620']];
+    const lvl = cur.s === 3 ? 2 : cur.s;
+    return {
+      who: c.who, status: c.st, av: c.av, msgs: msgs, typing: this.state.typing,
+      waSel: String(!ig), igSel: String(ig), tabWa: tab(!ig), tabIg: tab(ig),
+      showWa: () => this.start('wa'), showIg: () => this.start('ig'),
+      screenStyle: 'height: 100%; border-radius: 42px; overflow: hidden; display: flex; flex-direction: column; background: ' + (ig ? '#ffffff' : '#efeae2'),
+      headStyle: 'display: flex; align-items: center; gap: 10px; padding: 36px 18px 12px; ' + (ig ? 'background: #ffffff; color: #111b21; border-bottom: 1px solid #ececec' : 'background: #0b5c52; color: #ffffff'),
+      avStyle: 'width: 36px; height: 36px; flex: none; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 15px; background: #f2c24f; color: #15171a' + (ig ? '; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #d62976' : ''),
+      inputStyle: 'border-radius: 999px; padding: 9px 16px; font-size: 14px; color: #667781; ' + (ig ? 'border: 1px solid #dbdbdb; background: #ffffff' : 'background: #ffffff'),
+      slotStyle: 'border-radius: 8px; padding: 2px 9px; font-weight: 600; font-size: 13px; ' + (ig ? 'border: 1px solid #3797f0; color: #1f6fc4' : 'border: 1px solid #0b7a6e; color: #0b6b60'),
+      typingStyle: 'align-self: flex-start; display: flex; gap: 4px; padding: 13px 14px; border-radius: ' + (ig ? '20px' : '12px') + '; color: #54656f; background: ' + (ig ? '#efefef' : '#ffffff'),
+      people: this.P.map((p, i) => ({
+        n: p.n, ch: p.ch, last: p.last, tag: tags[p.s], ini: p.n.split(' ').map((w) => w[0]).join(''), cur: String(i === sel),
+        pick: () => this.setState({ sel: i }),
+        rowStyle: 'width: 100%; display: flex; gap: 12px; align-items: center; padding: 12px 14px; min-height: 64px; border: 0; border-radius: 12px; font: inherit; color: #15171a; cursor: pointer; background: ' + (i === sel ? '#fbf3dc' : 'transparent'),
+        tagStyle: 'flex: none; font-size: 12.5px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: ' + tagCol[p.s][0] + '; color: ' + tagCol[p.s][1]
+      })),
+      cur: { n: cur.n, ch: cur.ch, since: cur.since, nx: cur.nx, ini: cur.n.split(' ').map((w) => w[0]).join(''), tl: cur.tl.map((e) => ({ a: e[0], b: e[1] })) },
+      stages: ['Nuevo', 'Cotizó', 'Agendó', 'Asistió', 'Volvió'].map((l, j) => ({ label: l, style: 'text-align: center; font-size: 13px; font-weight: 500; padding: 9px 6px; white-space: nowrap; background: ' + (j <= lvl ? '#15171a' : '#eceae4') + '; color: ' + (j <= lvl ? '#f2c24f' : '#5c6168') + '; border-radius: ' + (j === 0 ? '10px 0 0 10px' : j === 4 ? '0 10px 10px 0' : '0') })),
+      send: (e) => { e.preventDefault(); this.setState({ sent: 'Esta es una propuesta: el formulario todavía no envía datos.' }); },
+      sent: this.state.sent
+    };
+  }
+}
+</script>
+<script src="assets/dc-lite.js"></script>
+</body>
+</html>

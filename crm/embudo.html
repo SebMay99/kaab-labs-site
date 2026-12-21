@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Embudo y campañas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F6F3}
+a{color:#0B5E57}a:hover{color:#083F3A}
+button{font:inherit;cursor:pointer}
+.nav a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;color:#3B4048;text-decoration:none;font-size:14px}
+.nav a:hover{background:#ECECE7;color:#16181D}
+.card{background:#FFFFFF;border:1px solid #E4E4DE;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
+.t th,.t td{padding:12px 14px;border-bottom:1px solid #EFEFEA;text-align:left}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+
+<div style="min-height:860px;display:flex;flex-wrap:wrap;font-family:Inter, system-ui, sans-serif;color:#16181D;background:#F6F6F3">
+
+<nav class="nav" aria-label="Secciones" style="flex:1 1 220px;max-width:248px;box-sizing:border-box;padding:28px 18px;border-right:1px solid #E4E4DE;background:#FBFBF9;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Inter Tight', Inter, sans-serif;font-weight:700;font-size:17px;letter-spacing:-0.01em;padding:0 12px 4px">Kaab</div>
+<div style="font-size:12px;color:#6A6F78;padding:0 12px 22px">Ferretería Luna</div>
+<a href="#">Resumen</a>
+<a href="#">Bandeja en vivo</a>
+<a href="./">Clientes</a>
+<a href="#" aria-current="page" style="background:#E6EFEC;color:#0B5E57;font-weight:600">Embudo</a>
+<a href="#">Pendientes <span style="margin-left:auto;font-size:12px;font-weight:600;color:#9A4A00;background:#FDF0E1;border-radius:99px;padding:1px 8px">3</span></a>
+<a href="#">Agenda</a>
+<a href="#">Catálogo</a>
+<a href="#">Información</a>
+<a href="#">Mi factura</a>
+<a href="#">Configuración</a>
+</nav>
+
+<main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:28px 40px 48px;display:flex;flex-direction:column;gap:22px">
+
+<header style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<h1 style="margin:0;font-family:'Inter Tight', Inter, sans-serif;font-weight:600;font-size:28px;letter-spacing:-0.02em">Embudo</h1>
+<span style="font-size:14px;color:#4A4F57">Últimos 30 días · las etapas avanzan solas cuando el asistente cotiza o agenda</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<button type="button" style="height:44px;padding:0 18px;border-radius:10px;border:1px solid #D9D9D2;background:#FFFFFF;color:#16181D;font-size:14px;font-weight:500">Filtrar por etiqueta</button>
+<button type="button" style="height:44px;padding:0 18px;border-radius:10px;border:1px solid #0B5E57;background:#0B5E57;color:#FFFFFF;font-size:14px;font-weight:500">Nueva campaña</button>
+</div>
+</header>
+
+<div style="overflow-x:auto">
+<div style="display:grid;grid-template-columns:repeat(5, minmax(200px, 1fr));gap:14px;min-width:1040px">
+
+<section aria-label="Nuevo" style="background:#EFEFEA;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px"><span style="font-size:14px;font-weight:600">Nuevo</span><span style="font-size:13px;color:#4A4F57;font-variant-numeric:tabular-nums">48</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Jorge Medina</span><span style="font-size:12px;color:#6A6F78">WhatsApp · hace 12 min</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">@arq.paulina</span><span style="font-size:12px;color:#6A6F78">Instagram · hace 1 h</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Luis Herrera</span><span style="font-size:12px;color:#6A6F78">WhatsApp · ayer</span></div>
+<span style="font-size:12px;color:#6A6F78;padding:0 4px">y 45 más</span>
+</section>
+
+<section aria-label="Interesado" style="background:#EFEFEA;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px"><span style="font-size:14px;font-weight:600">Interesado</span><span style="font-size:13px;color:#4A4F57;font-variant-numeric:tabular-nums">31</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Carmen Ruiz</span><span style="font-size:12px;color:#6A6F78">Preguntó por impermeabilizante</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Constructora Alba</span><div style="display:flex;gap:6px"><span style="font-size:11px;font-weight:500;padding:2px 8px;border-radius:99px;background:#E6EFEC;color:#0B5E57">mayoreo</span></div></div>
+<span style="font-size:12px;color:#6A6F78;padding:0 4px">y 29 más</span>
+</section>
+
+<section aria-label="Cotizado" style="background:#EFEFEA;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px"><span style="font-size:14px;font-weight:600">Cotizado</span><span style="font-size:13px;color:#4A4F57;font-variant-numeric:tabular-nums">19 · $86,400</span></div>
+<a href="./" class="card" style="text-decoration:none;color:#16181D;border-color:#0B5E57"><span style="font-size:14px;font-weight:500">Mariana Ortega</span><span style="font-size:13px;font-weight:600;font-variant-numeric:tabular-nums">$4,872.00</span><span style="font-size:12px;color:#9A4A00">Pendiente hoy 17:00</span></a>
+<div class="card"><span style="font-size:14px;font-weight:500">Ricardo Pérez</span><span style="font-size:13px;font-weight:600;font-variant-numeric:tabular-nums">$12,150.00</span><span style="font-size:12px;color:#6A6F78">Sin respuesta hace 2 días</span></div>
+<span style="font-size:12px;color:#6A6F78;padding:0 4px">y 17 más</span>
+</section>
+
+<section aria-label="Agendado" style="background:#EFEFEA;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px"><span style="font-size:14px;font-weight:600">Agendado</span><span style="font-size:13px;color:#4A4F57;font-variant-numeric:tabular-nums">11</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Talleres Vega</span><span style="font-size:12px;color:#6A6F78">Entrega mié 22, 10:00</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Sofía Lara</span><span style="font-size:12px;color:#6A6F78">Recoge jue 23, 16:30</span></div>
+<span style="font-size:12px;color:#6A6F78;padding:0 4px">y 9 más</span>
+</section>
+
+<section aria-label="Cliente" style="background:#EFEFEA;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px"><span style="font-size:14px;font-weight:600">Cliente</span><span style="font-size:13px;color:#4A4F57;font-variant-numeric:tabular-nums">7</span></div>
+<div class="card"><span style="font-size:14px;font-weight:500">Obras Delta</span><span style="font-size:12px;color:#6A6F78">3 compras · $38,900</span></div>
+<span style="font-size:12px;color:#6A6F78;padding:0 4px">y 6 más</span>
+</section>
+
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start">
+
+<section aria-labelledby="conv" style="flex:1 1 420px;min-width:0;background:#FFFFFF;border:1px solid #E4E4DE;border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+<h2 id="conv" style="margin:0;font-size:15px;font-weight:600">De una etapa a la siguiente</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width:40%;font-size:12px;font-weight:500;color:#6A6F78">Paso</th><th scope="col" style="width:30%;font-size:12px;font-weight:500;color:#6A6F78;text-align:right">Avanzan</th><th scope="col" style="width:30%;font-size:12px;font-weight:500;color:#6A6F78;text-align:right">Tiempo típico</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight:500">Nuevo → Interesado</th><td style="text-align:right;font-variant-numeric:tabular-nums">65%</td><td style="text-align:right;color:#4A4F57">el mismo día</td></tr>
+<tr><th scope="row" style="font-weight:500">Interesado → Cotizado</th><td style="text-align:right;font-variant-numeric:tabular-nums">61%</td><td style="text-align:right;color:#4A4F57">4 h</td></tr>
+<tr><th scope="row" style="font-weight:500">Cotizado → Agendado</th><td style="text-align:right;font-variant-numeric:tabular-nums">58%</td><td style="text-align:right;color:#4A4F57">1.5 días</td></tr>
+<tr><th scope="row" style="font-weight:500">Agendado → Cliente</th><td style="text-align:right;font-variant-numeric:tabular-nums">64%</td><td style="text-align:right;color:#4A4F57">3 días</td></tr>
+</tbody>
+</table>
+<span style="font-size:12px;color:#6A6F78">Cifras de ejemplo para el diseño.</span>
+</section>
+
+<section aria-labelledby="camp" style="flex:1 1 380px;min-width:0;background:#FFFFFF;border:1px solid #E4E4DE;border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap"><h2 id="camp" style="margin:0;font-size:15px;font-weight:600">Nueva campaña</h2><span style="font-size:12px;color:#6A6F78">Se cobra aparte en tu factura</span></div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;color:#4A4F57">Para
+<span style="height:44px;box-sizing:border-box;border:1px solid #D9D9D2;border-radius:10px;padding:0 12px;display:flex;align-items:center;gap:8px;font-size:14px;color:#16181D">Etiqueta <span style="font-size:12px;font-weight:500;padding:2px 8px;border-radius:99px;background:#E6EFEC;color:#0B5E57">mayoreo</span></span>
+</label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;color:#4A4F57">Plantilla aprobada por Meta
+<span style="height:44px;box-sizing:border-box;border:1px solid #D9D9D2;border-radius:10px;padding:0 12px;display:flex;align-items:center;font-size:14px;color:#16181D">promo_mayoreo_enero</span>
+</label>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:12px;padding:12px;border-radius:10px;background:#F6F6F3">
+<div><dt style="font-size:12px;color:#6A6F78">La reciben</dt><dd style="margin:2px 0 0;font-size:18px;font-weight:600">42</dd></div>
+<div><dt style="font-size:12px;color:#6A6F78">Sin consentimiento</dt><dd style="margin:2px 0 0;font-size:18px;font-weight:600">9</dd></div>
+<div><dt style="font-size:12px;color:#6A6F78">Costo estimado</dt><dd style="margin:2px 0 0;font-size:18px;font-weight:600">[COSTO]</dd></div>
+</dl>
+<button type="button" style="height:44px;border-radius:10px;border:1px solid #0B5E57;background:#0B5E57;color:#FFFFFF;font-size:14px;font-weight:500">Revisar y enviar</button>
+</section>
+
+</div>
+</main>
+</div>
+</template>
+<script type="text/plain" id="dc-logic">
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+<script src="../assets/dc-lite.js"></script>
+</body>
+</html>
