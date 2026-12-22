@@ -1,7 +1,15 @@
+import { MapPinIcon, FileTextIcon, CreditCardIcon, ExternalLinkIcon } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 /** c = customer, b = assistant, o = a person from the business, s = system note. */
-export type Msg = { from: 'c' | 'b' | 'o' | 's'; text: string; time?: string; slots?: string[]; who?: string; card?: { title: string; lines: string[] } }
+export type Msg = { from: 'c' | 'b' | 'o' | 's'; text: string; time?: string; slots?: string[]; who?: string; card?: { title: string; lines: string[] }
+  /** A location. WhatsApp shows a pin; Instagram and Messenger show a map link (or typed address from the customer). */
+  loc?: { title: string; address: string }
+  /** A document, such as the quote PDF. */
+  doc?: { name: string; meta: string }
+  /** A payment link preview. */
+  pay?: { title: string; sub: string; url: string }
+}
 
 /** WhatsApp, Instagram or Messenger style conversation. botRight=true is the business view. */
 export function Chat({ msgs, ig = false, ms = false, name, sub, initials, botRight = true, typing = false, className, fill = false, labels = false }: {
@@ -31,6 +39,34 @@ export function Chat({ msgs, ig = false, ms = false, name, sub, initials, botRig
               {m.from === 'b' && (botRight || labels) && <span className={cn('mb-0.5 block text-[11px] font-semibold', round && mine ? 'text-white/85' : 'text-brand-text')}>Asistente</span>}
               {m.from === 'o' && <span className={cn('mb-0.5 block text-[11px] font-semibold', round && mine ? 'text-white/85' : 'text-info')}>{m.who ?? 'Dueño'}</span>}
               {m.text}
+              {m.loc && (round ? (
+                m.from === 'c'
+                  ? <span className="block">{m.loc.address}</span>
+                  : <span className="mt-1 block"><span className={cn('flex items-center gap-1 underline underline-offset-2', mine ? 'text-white' : 'text-[#0866ff] dark:text-[#5aa7ff]')}><ExternalLinkIcon className="size-3" />maps.app.goo.gl/k4ab</span><span className="block text-[11.5px] opacity-75">{m.loc.title} · {m.loc.address}</span></span>
+              ) : (
+                <span className="mt-0.5 mb-1 block w-56 max-w-full overflow-hidden rounded-md">
+                  <span className="relative block h-24 bg-[#e8eef0] dark:bg-[#2a3942]" aria-hidden="true">
+                    <span className="absolute inset-0 bg-[linear-gradient(90deg,transparent_46%,#fff_46%,#fff_52%,transparent_52%),linear-gradient(0deg,transparent_38%,#fff_38%,#fff_44%,transparent_44%),linear-gradient(120deg,transparent_70%,#f8e7b5_70%,#f8e7b5_74%,transparent_74%)] opacity-90 dark:opacity-20" />
+                    <MapPinIcon className="absolute top-1/2 left-1/2 size-7 -translate-x-1/2 -translate-y-full fill-[#ea4335] text-[#a52714]" />
+                  </span>
+                  <span className="block px-1 pt-1.5"><span className="block text-[12.5px] font-semibold">{m.loc.title}</span><span className="block text-[11.5px] opacity-75">{m.loc.address}</span></span>
+                </span>
+              ))}
+              {m.doc && (
+                <span className={cn('mt-0.5 mb-1 flex w-56 max-w-full items-center gap-2.5 rounded-md p-2', round ? 'bg-black/5 dark:bg-white/10' : 'bg-black/5 dark:bg-black/20')}>
+                  <span className="grid size-9 shrink-0 place-items-center rounded bg-[#e5483b] text-white"><FileTextIcon className="size-4" /></span>
+                  <span className="min-w-0"><span className="block truncate text-[12.5px] font-semibold">{m.doc.name}</span><span className="block text-[11px] opacity-70">{m.doc.meta}</span></span>
+                </span>
+              )}
+              {m.pay && (
+                <span className={cn('mt-0.5 mb-1 block w-56 max-w-full overflow-hidden rounded-md', round ? 'bg-black/5 dark:bg-white/10' : 'bg-black/5 dark:bg-black/20')}>
+                  <span className="flex items-center gap-2.5 p-2">
+                    <span className="grid size-9 shrink-0 place-items-center rounded bg-[#f5b83d] text-[#3a2a05]"><CreditCardIcon className="size-4" /></span>
+                    <span className="min-w-0"><span className="block text-[12.5px] font-semibold">{m.pay.title}</span><span className="block text-[11px] opacity-70">{m.pay.sub}</span></span>
+                  </span>
+                  <span className={cn('block truncate px-2 pb-1.5 text-[11.5px] underline underline-offset-2', round ? 'text-[#0866ff] dark:text-[#5aa7ff]' : 'text-[#027eb5] dark:text-[#53bdeb]')}>{m.pay.url}</span>
+                </span>
+              )}
               {m.card && (
                 <span className={cn('mt-1.5 mb-1 block overflow-hidden rounded-md border', round ? 'border-black/10 dark:border-white/15' : 'border-black/10 dark:border-white/10')}>
                   <span className="block h-16 bg-[linear-gradient(135deg,#f5b83d_0%,#d98e2b_45%,#6b8f71_100%)] opacity-90" aria-hidden="true" />
