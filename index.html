@@ -1,154 +1,21 @@
 <!doctype html>
-<html lang="es-MX" data-theme="dark">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Kaab Labs · Asistente para WhatsApp e Instagram</title>
-<meta name="description" content="Un asistente en WhatsApp e Instagram que agenda, cotiza y resuelve dudas de tus clientes, con un CRM que se llena solo.">
-<script>try{var t=localStorage.getItem('kaab-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/kaab.css">
-<link rel="stylesheet" href="assets/site.css">
-</head>
-<body>
-<div class="draft">Borrador privado, pendiente de aprobación. Lo que va entre corchetes falta por decidir.</div>
-
-<header class="nav-top">
-<div class="wrap">
-<a class="brand" href="#inicio"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2l10.4 6v12L14 26 3.6 20V8z" fill="currentColor"/><path d="M14 9.2l4.6 2.6v5.4L14 19.8l-4.6-2.6v-5.4z" fill="#f5b83d"/></svg>Kaab Labs</a>
-<nav aria-label="Secciones"><a href="#producto">Producto</a><a href="#crm">CRM</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a></nav>
-<div class="end">
-<button class="icon-btn" type="button" data-theme-toggle><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
-<a class="btn" href="app/resumen.html">Ver demo</a>
-<a class="btn pri" href="#demo">Agenda una llamada</a>
-</div>
-</div>
-</header>
-
-<section class="hero" id="inicio">
-<div class="wrap">
-<div>
-<span class="eyebrow"><span class="pill acc">Nuevo</span>WhatsApp e Instagram en un solo asistente</span>
-<h1>Tu negocio contesta solo. <span class="soft">Tú decides cuándo entrar.</span></h1>
-<p class="lead"><span class="tbd">[Nombre del producto]</span> agenda citas, da precios exactos de tu catálogo y resuelve dudas a cualquier hora. Cuando hace falta una persona, te pasa el chat. Cada cliente queda en tu CRM sin que captures nada.</p>
-<div class="cta"><a class="btn pri lg" href="#demo">Agenda una llamada</a><a class="btn lg" href="app/resumen.html">Explorar la demo del panel</a></div>
-<div class="stats"><div><b>Respuesta en segundos</b><span>las 24 horas</span></div><div><b>Precios sin errores</b><span>los calcula el sistema</span></div><div><b>Hecho en México</b><span>para negocios de aquí</span></div></div>
-</div>
-<div class="device">
-<div class="seg" role="tablist" aria-label="App"><button type="button" role="tab" data-app="wa" aria-selected="true">WhatsApp</button><button type="button" role="tab" data-app="ig" aria-selected="false">Instagram</button></div>
-<div class="phone" data-phone>
-<div class="chat">
-<div class="bar"><span class="avatar" data-av>CP</span><div><b data-name>Consultorio Dra. Pérez</b><small data-sub>en línea</small></div></div>
-<div class="msgs" aria-live="polite"></div>
-<div class="compose"><span>Mensaje</span></div>
-</div>
-</div>
-<span class="note">Conversaciones de ejemplo. El asistente contesta solo.</span>
-</div>
-</div>
-</section>
-
-<section class="band" id="producto">
-<div class="wrap">
-<div class="band-h"><span class="k">Producto</span><h2>Lo repetitivo lo resuelve el asistente. Lo importante sigue siendo tuyo.</h2><p>Atiende igual a las 11 de la noche que a las 11 de la mañana, y sabe cuándo parar.</p></div>
-<div class="bento">
-<div class="tile w3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>Agenda sin empalmes</h3><p>Solo ofrece horarios libres de tu agenda real, se conecta con Google, Apple y Outlook, y manda recordatorio un día antes.</p>
-<div class="demo"><div class="mini"><span>Mar 22 · 17:00 · Consulta general</span><span class="pill ok"><span class="dot"></span>Confirmada</span></div><div class="mini"><span>Mié 23 · 10:00 · Entrega de pedido</span><span class="pill ok"><span class="dot"></span>Confirmada</span></div></div></div>
-<div class="tile w3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 .7V2l-1 .7-3-2-3 2-3-2-3 2-3-2z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><h3>Cotizaciones exactas</h3><p>El asistente toma los precios de tu catálogo y el total lo calcula el sistema, no la inteligencia artificial. No inventa números.</p>
-<div class="demo"><div class="mini num"><span>12 × Cemento gris 50 kg</span><span>$3,240.00</span></div><div class="mini num"><span>Total con IVA</span><span style="color:var(--acc-text)">$4,872.00</span></div></div></div>
-<div class="tile"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg></span><h3>Resuelve dudas</h3><p>Horarios, ubicación, pagos y servicios. Lo que no sabe, no lo inventa: te lo pasa.</p></div>
-<div class="tile"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span><h3>Te pasa el chat</h3><p>Si el cliente pide una persona, te avisa y se calla. Contestas desde tu celular o desde el panel.</p></div>
-<div class="tile"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><h3>Datos protegidos</h3><p>Un filtro quita datos sensibles antes de la inteligencia artificial. En consultorios nunca procesa datos de salud.</p></div>
-</div>
-</div>
-</section>
-
-<section class="band" id="crm">
-<div class="wrap">
-<div class="band-h"><span class="k">CRM</span><h2>Un CRM que se llena solo.</h2><p>Cada persona que escribe queda registrada con su historial, sus citas y sus cotizaciones. Tú solo das seguimiento.</p></div>
-<div class="window">
-<div class="window-bar"><i></i><i></i><i></i><span>kaab.app/embudo</span></div>
-<div class="preview">
-<div class="pside"><span>Resumen</span><span>Bandeja en vivo</span><span>Clientes</span><span class="on">Embudo</span><span>Pendientes</span><span>Agenda</span><span>Catálogo</span></div>
-<div class="pmain">
-<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><b style="font-size:18px;letter-spacing:-0.02em">Embudo</b><span class="faint" style="font-size:13px">Últimos 30 días</span></div>
-<div class="kanban" style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(180px,1fr);gap:10px;overflow-x:auto">
-<div style="display:grid;gap:8px;align-content:start;padding:10px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line)"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600"><span>Nuevo</span><span class="num faint">48</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">Jorge Medina</b><span class="faint">WhatsApp · hace 12 min</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">@arq.paulina</b><span class="faint">Instagram · hace 1 h</span></div></div>
-<div style="display:grid;gap:8px;align-content:start;padding:10px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line)"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600"><span>Cotizado</span><span class="num faint">$86,400</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">Mariana Ortega</b><span class="num">$4,872.00</span><span style="color:var(--acc-text)">Pendiente hoy 17:00</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">Ricardo Pérez</b><span class="num">$12,150.00</span></div></div>
-<div style="display:grid;gap:8px;align-content:start;padding:10px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line)"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600"><span>Agendado</span><span class="num faint">11</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">Talleres Vega</b><span class="faint">Entrega mié 22, 10:00</span></div></div>
-<div style="display:grid;gap:8px;align-content:start;padding:10px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line)"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600"><span>Cliente</span><span class="num faint">7</span></div><div class="mini" style="display:grid;gap:2px"><b style="font-weight:500">Obras Delta</b><span class="faint num">3 compras · $38,900</span></div></div>
-</div>
-<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><span class="faint" style="font-size:13px">Vista de ejemplo con datos inventados.</span><a class="btn" href="app/embudo.html">Abrir la demo completa</a></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<div class="band-h"><span class="k">Cómo arrancamos</span><h2>Nosotros lo configuramos. Tú lo apruebas.</h2></div>
-<ol class="steps-h" style="padding:0;margin:0">
-<li><b>Platicamos</b><p>Nos cuentas tus servicios, precios, horarios y qué casos quieres atender tú.</p></li>
-<li><b>Lo configuramos</b><p>Cargamos tu catálogo y tu agenda, y armamos la conversación de tu negocio.</p></li>
-<li><b>Lo pruebas</b><p>Antes de que lo vea un cliente, lo pruebas desde tu panel hasta que te convenza.</p></li>
-<li><b>Sale en vivo</b><p>Conectamos tu WhatsApp e Instagram. Sigues usando WhatsApp Business en tu celular.</p></li>
-</ol>
-</div>
-</section>
-
-<section class="band" id="precio">
-<div class="wrap price">
-<div class="band-h" style="margin:0"><span class="k">Precio</span><h2>Un precio claro, sin sorpresas.</h2><p>Una mensualidad que ya incluye tus conversaciones. Si creces, pagas solo lo extra y lo ves en tu panel al momento.</p><p class="faint" style="font-size:14.5px">Una conversación es una ventana de 24 horas con un cliente, sin importar cuántos mensajes se manden. Los cargos de WhatsApp de Meta van incluidos.</p></div>
-<div class="plan">
-<span class="mute" style="font-size:14px">Mensualidad</span>
-<div class="amount"><b class="num">$2,490</b><span class="mute">MXN al mes</span></div>
-<ul>
-<li><span>Conversaciones incluidas</span><span class="num">400 al mes</span></li>
-<li><span>Conversación extra</span><span class="num">$3 MXN</span></li>
-<li><span>Uso de inteligencia artificial</span><span>Según consumo, visible en tu panel</span></li>
-<li><span>Alta y configuración</span><span class="tbd num">[$3,990 MXN, pago único]</span></li>
-<li><span>WhatsApp, Instagram y CRM</span><span>Incluidos</span></li>
-</ul>
-<a class="btn pri lg" href="#demo" style="width:100%">Agenda una llamada</a>
-<p class="faint" style="font-size:12.5px;margin-top:12px">Precios sin IVA.</p>
-</div>
-</div>
-</section>
-
-<section class="band" id="preguntas">
-<div class="wrap">
-<div class="band-h"><span class="k">Preguntas</span><h2>Preguntas frecuentes</h2></div>
-<div class="faq">
-<details><summary>¿Tengo que cambiar mi número de WhatsApp?</summary><p>No. Usamos tu número y puedes seguir contestando desde la app de WhatsApp Business. Cuando tú escribes en un chat, el asistente se pausa en ese chat.</p></details>
-<details><summary>¿Qué pasa si el asistente no sabe algo?</summary><p>Le dice al cliente que una persona le contesta y te avisa. El panel te muestra las preguntas que no supo responder para que le agregues la respuesta.</p></details>
-<details><summary>¿Es seguro para un consultorio?</summary><p>El asistente solo maneja temas administrativos: citas, precios y dudas generales. Si un paciente manda síntomas, diagnósticos o recetas, el sistema lo bloquea antes de que llegue a la inteligencia artificial y te pasa el chat.</p></details>
-<details><summary>¿Puedo cambiar mis precios y horarios?</summary><p>Sí, desde tu panel y cuando quieras.</p></details>
-<details><summary>¿Cuánto tarda en estar listo?</summary><p><span class="tbd">[Plazo por definir]</span> desde que nos das tu información.</p></details>
-<details><summary>¿Hay plazo forzoso?</summary><p class="tbd">[Por definir]</p></details>
-</div>
-</div>
-</section>
-
-<section class="cta-band" id="demo">
-<div class="wrap">
-<div><h2>Míralo atender a tus clientes.</h2><p class="mute" style="font-size:17px;margin-top:16px;max-width:480px">En una llamada te mostramos el asistente contestando como lo haría en tu WhatsApp, con tus propios servicios.</p></div>
-<form id="lead">
-<label class="field" for="nombre">Tu nombre<input class="input" id="nombre" autocomplete="name"></label>
-<label class="field" for="tel">WhatsApp<input class="input" id="tel" type="tel" autocomplete="tel"></label>
-<label class="field" for="giro">Giro<select class="input" id="giro"><option>Consultorio médico o dental</option><option>Peluquería, estética o spa</option><option>Tienda o ferretería</option><option>Otro</option></select></label>
-<button class="btn pri lg" type="submit">Quiero mi llamada</button>
-<p id="ok" class="faint" role="status" style="font-size:13px;min-height:1.4em"></p>
-</form>
-</div>
-</section>
-
-<footer class="foot"><div class="wrap"><span>© 2026 Kaab Labs · México</span><span><a href="app/resumen.html">Demo del panel</a> · <span class="tbd">[Aviso de privacidad]</span> · <span class="tbd">[Contacto]</span></span></div></footer>
-
-<script src="assets/kaab.js"></script>
-<script>document.getElementById('lead').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').textContent='Es un borrador: el formulario todavía no envía datos.'})</script>
-</body>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <script>try{var t=localStorage.getItem("kaab-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");if(t==="dark")document.documentElement.classList.add("dark")}catch(e){document.documentElement.classList.add("dark")}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="./brand/kaab-mark.svg" />
+    <title>Kaab Labs · Asistente para WhatsApp e Instagram</title>
+    <meta name="description" content="Un asistente en WhatsApp e Instagram que agenda, cotiza y resuelve dudas de tus clientes, con un CRM que se llena solo." />
+    <script type="module" crossorigin src="./static/landing-V4MDLg2z.js"></script>
+    <link rel="modulepreload" crossorigin href="./static/select-HbTGKF_Z.js">
+    <link rel="stylesheet" crossorigin href="./static/select-CGt-i-Rs.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

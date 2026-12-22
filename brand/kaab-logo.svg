@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" fill="none">
+  <g>
+  <g stroke="#111111" stroke-width="4" stroke-linecap="round">
+    <path d="M55 25 L45 13"/><path d="M65 25 L75 13"/>
+    <path d="M58 48 C44 36 14 34 12 50 C10 66 42 62 58 48 Z"/>
+    <path d="M62 48 C76 36 106 34 108 50 C110 66 78 62 62 48 Z"/>
+  </g>
+  <circle cx="44" cy="11" r="4" fill="#111111"/><circle cx="76" cy="11" r="4" fill="#111111"/>
+  <path d="M48 36 A12 12 0 0 1 72 36 Q72 39 69 40 L51 40 Q48 39 48 36 Z" fill="#111111"/>
+  <path d="M60 45 L71 57 L49 57 Z" fill="#F5B83D"/>
+  <clipPath id="b"><rect x="41" y="60" width="38" height="36" rx="11"/></clipPath>
+  <g clip-path="url(#b)">
+    <rect x="41" y="60" width="38" height="5" fill="#111111"/>
+    <rect x="41" y="68" width="38" height="5" fill="#F5B83D"/>
+    <rect x="41" y="76" width="38" height="5" fill="#111111"/>
+    <rect x="41" y="84" width="38" height="5" fill="#F5B83D"/>
+    <rect x="41" y="91" width="38" height="5" fill="#111111"/>
+  </g>
+  <path d="M49 100 L71 100 L60 113 Z" fill="#111111"/>
+</g>
+  <text x="128" y="74" font-family="Geist, Montserrat, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1" fill="#111111">Kaab</text>
+  <text x="131" y="104" font-family="Geist, Montserrat, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="17" fill="#111111">Labs</text>
+</svg>

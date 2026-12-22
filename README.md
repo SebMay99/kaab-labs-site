@@ -1,22 +1,19 @@
 # Kaab Labs site (draft)
 
-Static site served with GitHub Pages. Dark and light themes, with a toggle that
-remembers the choice and follows the system setting by default.
+Private draft of the Kaab Labs landing page and the CRM demo. Not for clients until approved. Pages carry `noindex`.
 
-- `index.html`: client-facing landing page with the animated WhatsApp and Instagram demo.
-- `app/`: CRM demo for a sample business (Ferretería Luna): summary, live inbox,
-  clients, client profile, funnel, tasks, calendar, catalog, knowledge base,
-  billing and settings.
-- `assets/kaab.css`: design tokens and shared components. `assets/app.css`: app shell.
-  `assets/site.css`: landing layout. `assets/kaab.js`: theme, menu and demo interactions.
-- `crm/`: redirects from the first version's URLs.
+- `/` landing page
+- `/app/#/resumen` CRM demo (11 pages, sample data)
 
-The app pages share one shell and are generated:
+## Stack
+Vite + React + Tailwind CSS 4 + shadcn/ui (components in `site-src/src/components/ui`). Dark mode by default, light mode via toggle.
+Theme tokens live in `site-src/src/index.css`; brand files in `brand/`.
 
-```sh
-python3 tools/build_app.py
+## Build
 ```
-
-Edit `tools/build_app.py`, run it, and commit the generated `app/*.html`.
-
-This is a draft: pages carry `noindex`, sample data, and placeholders in brackets.
+cd site-src
+npm install
+npm run build   # writes index.html, app/index.html and static/ to the repo root
+```
+GitHub Pages serves `main` / (root). Commit the build output.
+`app/*.html` and `crm/*` are redirects kept for old links.
