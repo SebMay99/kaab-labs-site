@@ -83,7 +83,7 @@ export default function Landing() {
         <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-4 pt-16 pb-20 sm:px-6 md:pt-24 md:pb-28 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <Badge variant="outline" className="h-7 gap-2 rounded-full bg-card/70 pr-3 pl-1 text-[13px] font-normal backdrop-blur">
-              <Badge variant="brand" className="rounded-full">Nuevo</Badge>WhatsApp e Instagram en un solo asistente
+              <Badge variant="brand" className="rounded-full">Nuevo</Badge>WhatsApp, Instagram y Messenger en un solo asistente
             </Badge>
             <h1 className="mt-6 text-[42px] leading-[1.02] font-semibold tracking-[-0.045em] text-balance sm:text-6xl lg:text-[68px]">
               Tu negocio contesta solo. <span className="text-muted-foreground">Tú decides cuándo entrar.</span>
@@ -167,7 +167,7 @@ export default function Landing() {
 
       <Section kicker="Cómo arrancamos" title="Nosotros lo configuramos. Tú lo apruebas.">
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {[['Platicamos', 'Nos cuentas tus servicios, precios, horarios y qué casos quieres atender tú.'], ['Lo configuramos', 'Cargamos tu catálogo y tu agenda, y armamos la conversación de tu negocio.'], ['Lo pruebas', 'Antes de que lo vea un cliente, lo pruebas desde tu panel hasta que te convenza.'], ['Sale en vivo', 'Conectamos tu WhatsApp e Instagram. Sigues usando WhatsApp Business en tu celular.']].map(([t, d], i) => (
+          {[['Platicamos', 'Nos cuentas tus servicios, precios, horarios y qué casos quieres atender tú.'], ['Lo configuramos', 'Cargamos tu catálogo y tu agenda, y armamos la conversación de tu negocio.'], ['Lo pruebas', 'Antes de que lo vea un cliente, lo pruebas desde tu panel hasta que te convenza.'], ['Sale en vivo', 'Conectamos tu WhatsApp, Instagram y Messenger. Sigues usando WhatsApp Business en tu celular.']].map(([t, d], i) => (
             <li key={t}>
               <Card className="h-full gap-3 py-5">
                 <CardHeader className="px-5"><span className="num text-[13px] text-brand-text">0{i + 1}</span><CardTitle className="text-base">{t}</CardTitle><CardDescription className="text-[14.5px] leading-relaxed">{d}</CardDescription></CardHeader>
@@ -191,7 +191,7 @@ export default function Landing() {
               <div className="flex flex-wrap items-baseline gap-2"><span className="num text-5xl font-semibold tracking-tighter sm:text-6xl">$2,490</span><span className="text-muted-foreground">MXN al mes</span></div>
             </CardHeader>
             <CardContent className="grid gap-0">
-              {[['Conversaciones incluidas', '400 al mes'], ['Conversación extra', '$3 MXN'], ['Uso de inteligencia artificial', 'Según consumo, visible en tu panel'], ['Alta y configuración', <TBD key="a">[$3,990 MXN, pago único]</TBD>], ['WhatsApp, Instagram y CRM', 'Incluidos']].map(([a, b]) => (
+              {[['Conversaciones incluidas', '400 al mes'], ['Conversación extra', '$3 MXN'], ['Uso de inteligencia artificial', 'Según consumo, visible en tu panel'], ['Alta y configuración', <TBD key="a">[$3,990 MXN, pago único]</TBD>], ['WhatsApp, Instagram, Messenger y CRM', 'Incluidos']].map(([a, b]) => (
                 <div key={String(a)} className="flex flex-col justify-between gap-1 border-t py-3 text-[14.5px] sm:flex-row sm:gap-6">
                   <span className="text-muted-foreground">{a}</span><span className="font-medium sm:text-right">{b}</span>
                 </div>
